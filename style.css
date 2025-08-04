@@ -1,0 +1,6 @@
+.nav{
+  background-image: url('/contact-hero.jpg');
+  background-size: 100% 200px;
+  object-fit: cover;
+  background-repeat: no-repeat;
+}
